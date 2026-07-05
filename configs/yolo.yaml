@@ -1,0 +1,12 @@
+model_name: yolo_doc_fields
+model: yolov8n.pt
+# Можно заменить на yolo11n.pt или более новую nano-модель ultralytics, если установлена.
+data_yaml: data/yolo/data.yaml
+runs_dir: runs/yolo
+epochs: 80
+imgsz: 512
+batch: 1
+workers: 0
+patience: 20
+device: auto
+export_onnx: true

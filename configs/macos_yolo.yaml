@@ -1,0 +1,13 @@
+model_name: yolo_doc_fields_macos
+model: yolo11s.pt
+# fallback if yolo11s is unavailable: change to yolov8s.pt or yolov8n.pt
+data_yaml: data/yolo/data.yaml
+runs_dir: runs/yolo
+exports_dir: exports/yolo_doc_fields_macos
+epochs: 120
+imgsz: 768
+batch: 4
+workers: 2
+patience: 25
+device: mps
+export_onnx: true

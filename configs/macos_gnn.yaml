@@ -1,0 +1,13 @@
+model_name: graph_sage_macos
+processed_dir: data/processed
+runs_dir: runs/gnn
+exports_dir: exports/graph_sage_macos
+labels: [question, answer, header, other]
+epochs: 250
+learning_rate: 8.0e-4
+hidden_dim: 160
+num_layers: 3
+dropout: 0.2
+k_neighbors: 8
+device: mps
+export_onnx: true

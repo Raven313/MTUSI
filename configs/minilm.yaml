@@ -1,0 +1,18 @@
+model_name: minilm_bbox
+base_model: sentence-transformers/all-MiniLM-L6-v2
+processed_dir: data/processed
+runs_dir: runs/minilm
+exports_dir: exports/minilm_bbox
+labels: [question, answer, header, other]
+max_length: 64
+batch_size: 8
+epochs: 12
+learning_rate: 2.0e-4
+encoder_learning_rate: 2.0e-5
+freeze_encoder: true
+unfreeze_last_n_layers: 0
+hidden_dim: 256
+dropout: 0.15
+device: auto
+export_onnx: true
+architecture_name: MiniLM+bbox

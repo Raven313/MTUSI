@@ -1,0 +1,24 @@
+model_name: gemma_vlm_lora
+# Gemma VLM очень тяжёлая для 2 GB VRAM. Этот конфиг сделан максимально осторожным.
+# Для 2026 актуальный официальный пример Google использует Gemma 4 E2B.
+base_model: google/gemma-4-E2B
+processor_model: google/gemma-4-E2B-it
+llm_dataset: data/processed/llm_dataset.jsonl
+runs_dir: runs/gemma_vlm
+exports_dir: exports/gemma_vlm_lora
+max_samples: 64
+max_steps: 50
+num_train_epochs: 1
+learning_rate: 2.0e-4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16
+max_length: 1024
+lora_r: 4
+lora_alpha: 8
+lora_dropout: 0.05
+load_in_4bit: true
+device_map: auto
+bf16: false
+fp16: true
+low_cpu_mem_usage: true
+save_merged_model: false

@@ -1,0 +1,18 @@
+model_name: deberta_v3_bbox_macos
+base_model: microsoft/deberta-v3-base
+processed_dir: data/processed
+runs_dir: runs/deberta_bbox
+exports_dir: exports/deberta_v3_bbox_macos
+labels: [question, answer, header, other]
+max_length: 96
+batch_size: 16
+epochs: 16
+learning_rate: 2.0e-4
+encoder_learning_rate: 2.0e-5
+freeze_encoder: true
+unfreeze_last_n_layers: 0
+hidden_dim: 384
+dropout: 0.15
+device: mps
+export_onnx: true
+architecture_name: DeBERTa-v3+bbox

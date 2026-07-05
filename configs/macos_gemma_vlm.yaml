@@ -1,0 +1,25 @@
+model_name: gemma3_4b_vlm_lora_macos
+base_model: google/gemma-3-4b-it
+processor_model: google/gemma-3-4b-it
+llm_dataset: data/processed/llm_dataset.jsonl
+train_split: train
+runs_dir: runs/gemma_vlm
+exports_dir: exports/gemma3_4b_vlm_lora_macos
+max_samples: null
+max_steps: -1
+num_train_epochs: 2
+learning_rate: 1.0e-4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+max_length: 2048
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05
+load_in_4bit: false
+device_map: null
+device: mps
+bf16: false
+fp16: true
+low_cpu_mem_usage: true
+save_merged_model: false
+target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]

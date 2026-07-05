@@ -1,0 +1,13 @@
+model_name: gnn_graphsage_toy
+processed_dir: data/processed_toy
+runs_dir: runs/gnn_toy
+exports_dir: exports/gnn_graphsage_toy
+labels: [question, answer, header, other]
+epochs: 2
+learning_rate: 1.0e-3
+hidden_dim: 32
+num_layers: 2
+dropout: 0.10
+k_neighbors: 2
+device: cpu
+export_onnx: false
